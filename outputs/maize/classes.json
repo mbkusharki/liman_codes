@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "Maize_Streak_Virus",
+    "Maize_healthy",
+    "Northern_Leaf_Blight",
+    "Stem_Rust"
+  ],
+  "crop": "maize",
+  "disease": "Stem_Rust",
+  "root": "C:/Users/kusha/liman_codes/datasets/raw/maize"
+}

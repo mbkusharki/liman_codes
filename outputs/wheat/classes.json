@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "Brown_Rust",
+    "Fusarium_Head_Blight",
+    "Powdery_Mildew",
+    "wheat_healthy"
+  ],
+  "crop": "wheat",
+  "disease": "wheat_healthy",
+  "root": "C:/Users/kusha/liman_codes/datasets/raw/wheat"
+}

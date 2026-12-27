@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "Bacterial_Leaf_Blight",
+    "Rice_Blast",
+    "Rice_Healthy",
+    "Sheath_Blight"
+  ],
+  "crop": "rice",
+  "disease": "Sheath_Blight",
+  "root": "C:/Users/kusha/liman_codes/datasets/raw/rice"
+}
